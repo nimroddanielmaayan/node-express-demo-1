@@ -1,0 +1,8 @@
+node_modules
+dist
+build
+secrets.txt
+CLAUDE.md
+.claude
+.mcp.json
+.cursorrules
